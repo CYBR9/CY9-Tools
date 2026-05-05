@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CY9-Tools
+GenericName=Dicktop Security Suite
+Comment=Launcher for CY9-PK and CY9-Gmail tools
+Exec=/usr/bin/python3 /home/cybr9/CY9-Tools/launcher.py
+Icon=/home/cybr9/.local/share/icons/cy9/cy9_launcher.png
+Terminal=false
+Categories=Utility;Security;
+Keywords=cy9;dicktop;security;password;gmail;kali;
+StartupNotify=true
